@@ -1,0 +1,6 @@
+{
+  "name": "Gemini Code Studio",
+  "description": "A mobile-first cloud IDE powered by Gemini. Write, execute, and debug code remotely with AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
